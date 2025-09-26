@@ -35,3 +35,5 @@ source your_venv/bin/activate
 * lsof -i :8019  
 * lsof -i :8000    
 * lsof -i :8010
+
+####
