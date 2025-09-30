@@ -16,7 +16,7 @@
 ###基本操作
 #### 启动所有服务  
 * 激活虚拟环境  
-source your_venv/bin/activate  
+source venv_proxy/bin/activate 
 ./start_production.sh  
   
 * 停止所有服务    
