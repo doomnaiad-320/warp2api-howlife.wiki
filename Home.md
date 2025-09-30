@@ -17,6 +17,7 @@
 #### 启动所有服务  
 * 激活虚拟环境  
 source venv_proxy/bin/activate 
+./install_all_dependencies.sh
 ./start_production.sh  
   
 * 停止所有服务    
