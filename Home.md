@@ -19,7 +19,9 @@
 source venv_proxy/bin/activate 
 * 安装依赖
 ./install_all_dependencies.sh
-*启动服务
+* 安装库
+pip install httpx[http2]
+* 启动服务
 ./start_production.sh  
   
 * 停止所有服务    
